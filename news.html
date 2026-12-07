@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>News &amp; Updates – BRET Project</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); gap: 20px; margin-top: 20px; }
-    .news-card { border: 1px solid #e0e0e0; border-radius: 6px; padding: 18px; background: #fafafa; }
-    .news-card h3 { margin-top: 0; }
-    .video-container { margin-top: 15px; }
-    iframe { width: 100%; height: 220px; border: none; }
-    .resource-link { font-weight: 500; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News &amp; Updates – BRET Project</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:20px; margin-top:20px; }
+.news-card { border:1px solid #e0e0e0; border-radius:6px; padding:18px; background:#fafafa; }
+.news-card h3 { margin-top:0; }
+.video-container { margin-top:15px; }
+iframe { width:100%; height:220px; border:none; }
+.resource-link { font-weight:500; }
+.visit-thumbs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.visit-thumbs figure { margin:0; min-width:0; }
+.visit-thumbs img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; border-radius:6px; }
+.visit-thumbs figcaption { font-size:.85rem; color:#526477; margin-top:6px; text-align:center; }
+@media(max-width:540px) { .visit-thumbs { grid-template-columns:1fr; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -43,23 +48,23 @@
 </section>
 <section>
   <h2>Project News</h2>
+  <div class="news-card" id="moldovan-partner-visit-2026" style="margin-top:20px;">
+    <h3>Moldovan BRET partners visit Lund University: research exchange, field visit and bioenergy workshop</h3>
+    <p style="font-size:.9rem;color:#526477;margin:0 0 15px;"><strong>30 November – 2 December 2026</strong></p>
+    <div class="visit-thumbs">
+      <figure><a href="moldova-visit-2026.html"><img src="images/moldova-visit-2026/lund-group-thumb.jpg" alt="BRET project partners at Lund University" loading="lazy"></a><figcaption>Research exchange at Lund University</figcaption></figure>
+      <figure><a href="moldova-visit-2026.html#field-visit"><img src="images/moldova-visit-2026/field-visit-thumb.jpg" alt="Visit to a perennial crop research field in Sweden" loading="lazy"></a><figcaption>Perennial crop field visit</figcaption></figure>
+      <figure><a href="moldova-visit-2026.html#bioenergy-workshop"><img src="images/moldova-visit-2026/mini-Workshop_bioenergy.png" alt="Mini-workshop on sustainable straw management for bioenergy" loading="lazy"></a><figcaption>Mini-workshop on sustainable bioenergy (presentation screen digitally edited)</figcaption></figure>
+    </div>
+    <p>Moldovan BRET partners visited Lund University for a three-day research exchange combining project discussions, knowledge sharing and a field visit to a perennial crop research site in Sweden. The programme included a project presentation by Lucia Macrii and a mini-workshop on sustainable bioenergy featuring an invited presentation by Prof. Kristina Blennow, with Prof. Boris Boincean joining online.</p>
+    <p>The visit provided an opportunity to exchange research experiences, strengthen collaboration between the Swedish and Moldovan teams, and discuss research approaches for assessing the ecological and socioeconomic implications of renewable energy development.</p>
+    <p style="margin-bottom:0;"><a class="resource-link" href="moldova-visit-2026.html">Read the full story, view photographs and access meeting minutes →</a></p>
+  </div>
   <div class="news-grid"><div class="news-card">
     <h3>Kickoff Meeting – Lund University</h3>
     <p>The BRET consortium launched the project during its kickoff meeting hosted by Lund University. Partners from across Europe gathered to discuss research plans, case studies, and stakeholder engagement strategies for advancing biodiversity-positive renewable energy transitions.</p>
     <p><a class="resource-link" href="https://www.mgeo.lu.se/en/calendar/biodiversa-project-evidence-based-strategies-biodiversity-positive-renewable-energy-transition-bret" target="_blank">Read the event announcement →</a></p>
   </div></div>
-  
-    <div class="news-card" id="moldovan-partner-visit-2026" style="margin-top:20px;">
-    <h3>Moldovan partner visit to Lund and a perennial crop field site in Sweden</h3>
-    <p style="font-size:.9rem;color:#526477;margin:0 0 10px;"><strong>30 November – 2 December 2026</strong></p>
-    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:480px;">
-      <a><img src="images/moldova-visit-2026/lund-group-thumb.jpg" alt="BRET colleagues at Lund University" loading="lazy" width="600" height="360" style="width:100%;height:auto;display:block;border-radius:6px;"></a>
-      <a><img src="images/moldova-visit-2026/field-visit-thumb.jpg" alt="Visit to a perennial crop research field in Sweden" loading="lazy" width="600" height="360" style="width:100%;height:auto;display:block;border-radius:6px;"></a>
-    </div>
-    <p>Moldovan BRET partners visited Lund University for a research exchange featuring a project presentation by Lucia Macrii, a perennial crop field visit and a bioenergy mini-workshop with invited speaker Prof. Kristina Blennow and Prof. Boris Boincean joining online.</p>
-    <p style="margin-bottom:0;"><a class="resource-link" href="moldova-visit-2026.html">Read the full story, view photographs and access meeting minutes →</a></p>
-  </div>
-  
 </section>
 <section>
   <h2>Policy Briefs</h2>
@@ -91,13 +96,12 @@
 <section>
   <h2>Relevant Tools &amp; Resources</h2>
   <div class="news-grid">
-    <!-- Added: Sentinel-2 PPI Explorer -->
     <div class="news-card">
       <h3>Sentinel-2 PPI Explorer</h3>
       <p>Explore interactive time series of the Plant Phenology Index (PPI), NDVI, EVI2, and DVI from Sentinel-2 surface reflectance. Choose a location on the map or enter coordinates, select the period and spatial buffer, compare pixel screening options, and download the complete observations as CSV.</p>
       <p><a class="resource-link" href="s2-ppi-explorer.html">Launch the Sentinel-2 PPI Explorer →</a></p>
       <p><a href="https://s2project.projects.earthengine.app/view/s2-ppi-explorer" target="_blank" rel="noopener noreferrer">Open directly in Google Earth Engine ↗</a></p>
-      <hr style="border: 0; border-top: 1px solid #ddd; margin: 20px 0;">
+      <hr style="border:0;border-top:1px solid #ddd;margin:20px 0;">
       <h3>Phenology Trajectory Explorer</h3>
       <p>Interactively explore how vegetation trajectory shape, growth rate, asymmetry and seasonal overlap affect phenological transition dates and derivative-based metrics.</p>
       <p><a class="resource-link" href="phenology-explorer.html">Launch the Phenology Trajectory Explorer →</a></p>
